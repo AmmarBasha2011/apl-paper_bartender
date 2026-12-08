@@ -1,0 +1,20 @@
+{
+  "name": "paper_bartender",
+  "package": "paper-bartender",
+  "version": "1.0.0",
+  "title": "مكتبة paper_bartender للغة APL",
+  "description": "مكتبة paper_bartender للغة APL. كلمات عربية للغة APL تلف حزمة paper_bartender.",
+  "entry": "paper_bartender_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "paper-bartender"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "paper_bartender"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-paper_bartender"
+}
